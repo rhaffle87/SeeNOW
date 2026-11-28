@@ -26,6 +26,8 @@ htmlcov/
 .env
 config.json
 chrome_profile/
+helium_profile/
+launch_helium_debug.bat
 logs/
 question_cache.json
 sessions/
