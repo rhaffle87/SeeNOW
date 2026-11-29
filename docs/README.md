@@ -1,6 +1,6 @@
-# Huawei Cloud Study Guides & Master Reference Handbooks
+# Huawei Talent Study Guides & Master Reference Handbooks
 
-Kumpulan dokumentasi lengkap hasil ekstraksi materi resmi, transkrip video instruktur, glosarium terminologi, dan lab guide untuk sertifikasi Cloud Computing Huawei.
+Kumpulan dokumentasi lengkap hasil ekstraksi materi resmi, transkrip video instruktur, glosarium terminologi, dan lab guide untuk kursus sertifikasi Huawei Talent / Seeds for the Future.
 
 ---
 
@@ -11,6 +11,10 @@ Kumpulan dokumentasi lengkap hasil ekstraksi materi resmi, transkrip video instr
 | **HCIA-Cloud Computing V5.5** | [Master Guide](hcia-cloud-computing/HCIA-Cloud-Computing-V5.5-Complete-Master-Guide.md) | [14 Modul](hcia-cloud-computing/) | Cloud Basics, Server, Storage, Network, OS, Virtualization (FusionCompute), FusionAccess Desktop, Cloud Trends, Lab Guide |
 | **General Knowledge of Cloud Computing** | [Master Guide](general-knowledge-of-cloud-computing/General-Knowledge-of-Cloud-Computing-Master-Guide.md) | [7 Modul](general-knowledge-of-cloud-computing/) | Introduction & History, Advantages, Definitions, 3 Deployment Models, Cloud Architecture, OpenStack & Tools, Trends |
 | **Development and Basic Concepts of Cloud Computing** | [Master Guide](development-and-basic-concepts-of-cloud-computing/Development-and-Basic-Concepts-of-Cloud-Computing-Master-Guide.md) | [10 Modul](development-and-basic-concepts-of-cloud-computing/) | Cloud is Here, Advantages, Definition, Origin & Evolution, Deployment Models, Service Models (IaaS/PaaS/SaaS), Cloud Architecture, Enabler of New Techs, Cloud Trends, Terminology Summary |
+| **Cloud Advanced: Architecture and Technologies** | [Master Guide](cloud-advanced-architecture-and-technologies/Cloud-Advanced-Architecture-and-Technologies-Master-Guide.md) | [2 Modul](cloud-advanced-architecture-and-technologies/) | Cloud Data Center (PUE, Spine-Leaf, SDDC, Liquid Cooling, RoCE v2), Compute Virtualization (Type 1/2 Hypervisor, VT-x, EPT, VirtIO, SR-IOV, Live Migration, HA/DRS/DPM) |
+| **Overview of AI** | [Master Guide](overview-of-ai/Overview-of-AI-Master-Guide.md) | [7 Modul](overview-of-ai/) | Machines that Think, Schools of Thought, Strong vs Weak AI, Three Major Technology Directions, AI Everywhere, AI Controversies, Bright Prospects |
+| **5G Basics: What it's all about** | [Master Guide](5g-basics-what-its-all-about/5G-Basics-Master-Guide.md) | [7 Modul](5g-basics-what-its-all-about/) | History of 5G (1G–5G), Future Needs, Standards (3GPP), Spectrum, New Technologies, Cloudification, Health Safety |
+| **5G Network Architecture and Key Technologies** | [Master Guide](5g-network-architecture-and-key-technologies/5G-Network-Architecture-and-Key-Technologies-Master-Guide.md) | [4 Modul](5g-network-architecture-and-key-technologies/) | Introduction, 5G Key Capabilities & Network Architecture (SBA/AMF/UPF), 5G New Air Interface, Acronym & Abbreviation for 5G Advanced |
 
 ---
 
@@ -18,17 +22,12 @@ Kumpulan dokumentasi lengkap hasil ekstraksi materi resmi, transkrip video instr
 
 ```text
 docs/
-├── README.md                                             # Indeks utama seluruh kursus
-├── hcia-cloud-computing/                                 # Kursus HCIA-Cloud Computing V5.5
-│   ├── HCIA-Cloud-Computing-V5.5-Complete-Master-Guide.md
-│   ├── 01-cloud-computing-basics.md ... 14-lab-guide-summary.md
-│   └── README.md
-├── general-knowledge-of-cloud-computing/                 # Kursus General Knowledge of Cloud Computing
-│   ├── General-Knowledge-of-Cloud-Computing-Master-Guide.md
-│   ├── 01-introduction-and-history.md ... 07-trends.md
-│   └── README.md
-└── development-and-basic-concepts-of-cloud-computing/    # Kursus Development and Basic Concepts
-    ├── Development-and-Basic-Concepts-of-Cloud-Computing-Master-Guide.md
-    ├── 01-cloud-is-already-here-with-you.md ... 10-terminology-master-summary.md
-    └── README.md
+├── README.md                                                  # Indeks utama seluruh kursus
+├── hcia-cloud-computing/                                      # HCIA-Cloud Computing V5.5 (14 modul)
+├── general-knowledge-of-cloud-computing/                      # General Knowledge of Cloud Computing (7 modul)
+├── development-and-basic-concepts-of-cloud-computing/         # Development & Basic Concepts of Cloud Computing (10 modul)
+├── cloud-advanced-architecture-and-technologies/              # Cloud Advanced: Architecture & Technologies (2 modul)
+├── overview-of-ai/                                            # Overview of AI (7 modul)
+├── 5g-basics-what-its-all-about/                              # 5G Basics: What it's all about (7 modul)
+└── 5g-network-architecture-and-key-technologies/              # 5G Network Architecture & Key Technologies (4 modul)
 ```
