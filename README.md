@@ -75,7 +75,8 @@ seenow/
 │   ├── cloud-advanced-architecture-and-technologies/ # Cloud Advanced Master Guide & 2 Modules
 │   ├── overview-of-ai/          # Overview of AI Master Guide & 7 Modules
 │   ├── 5g-basics-what-its-all-about/ # 5G Basics Master Guide & 7 Modules
-│   └── 5g-network-architecture-and-key-technologies/ # 5G Network Architecture Master Guide & 4 Modules
+│   ├── 5g-network-architecture-and-key-technologies/ # 5G Network Architecture Master Guide & 4 Modules
+│   └── artificial-intelligence-technology-and-applications/ # AI Tech & Applications Master Guide & 9 Chapters
 ├── tests/
 │   ├── __init__.py
 │   ├── test_browser_engine.py   # CDP connection and frame locator tests

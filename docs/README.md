@@ -15,6 +15,7 @@ Kumpulan dokumentasi lengkap hasil ekstraksi materi resmi, transkrip video instr
 | **Overview of AI** | [Master Guide](overview-of-ai/Overview-of-AI-Master-Guide.md) | [7 Modul](overview-of-ai/) | Machines that Think, Schools of Thought, Strong vs Weak AI, Three Major Technology Directions, AI Everywhere, AI Controversies, Bright Prospects |
 | **5G Basics: What it's all about** | [Master Guide](5g-basics-what-its-all-about/5G-Basics-Master-Guide.md) | [7 Modul](5g-basics-what-its-all-about/) | History of 5G (1G–5G), Future Needs, Standards (3GPP), Spectrum, New Technologies, Cloudification, Health Safety |
 | **5G Network Architecture and Key Technologies** | [Master Guide](5g-network-architecture-and-key-technologies/5G-Network-Architecture-and-Key-Technologies-Master-Guide.md) | [4 Modul](5g-network-architecture-and-key-technologies/) | Introduction, 5G Key Capabilities & Network Architecture (SBA/AMF/UPF), 5G New Air Interface, Acronym & Abbreviation for 5G Advanced |
+| **Artificial Intelligence Technology and Applications** | [Master Guide](artificial-intelligence-technology-and-applications/Artificial-Intelligence-Technology-and-Applications-Master-Guide.md) | [9 Bab (47 Sub-Modul)](artificial-intelligence-technology-and-applications/) | AI Overview, Python Basics, Machine Learning, Deep Learning, MindSpore Framework, Huawei AI Platforms, Cutting-edge AI, Quantum Computing & ML, Lab Guides |
 
 ---
 
@@ -29,5 +30,6 @@ docs/
 ├── cloud-advanced-architecture-and-technologies/              # Cloud Advanced: Architecture & Technologies (2 modul)
 ├── overview-of-ai/                                            # Overview of AI (7 modul)
 ├── 5g-basics-what-its-all-about/                              # 5G Basics: What it's all about (7 modul)
-└── 5g-network-architecture-and-key-technologies/              # 5G Network Architecture & Key Technologies (4 modul)
+├── 5g-network-architecture-and-key-technologies/              # 5G Network Architecture & Key Technologies (4 modul)
+└── artificial-intelligence-technology-and-applications/       # Artificial Intelligence Technology & Applications (9 bab)
 ```
