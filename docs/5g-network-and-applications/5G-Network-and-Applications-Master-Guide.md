@@ -89,7 +89,7 @@ Mobile communications have evolved roughly once every decade since the 1980s, tr
    - Enterprises in manufacturing, energy, transportation, healthcare, and ports demand wireless connectivity to replace rigid industrial cabling while meeting deterministic requirements: **millisecond-level latency**, **99.999% reliability**, **massive uplink bandwidth**, and **strict data isolation**.
    - Traditional Wi-Fi suffers from unlicensed spectrum interference, weak mobility handover, and limited SLA guarantees; 4G lacks deterministic latency and network slicing.
 3. **Massive Internet of Things (IoT) & Ubiquitous Connectivity:**
-   - Smart cities, smart metering, logistics tracking, and environmental sensing require up to **1,000,000 connections per square kilometer** ($10^6/\text{km}^2$) with low power consumption and deep indoor coverage.
+   - Smart cities, smart metering, logistics tracking, and environmental sensing require up to **1,000,000 connections per square kilometer** (10⁶/km²) with low power consumption and deep indoor coverage.
 
 #### ITU-R IMT-2020 Three Core Application Scenarios & Eight Key Performance Indicators (KPIs)
 
@@ -106,9 +106,9 @@ The International Telecommunication Union (**ITU-R**) defines **IMT-2020** (5G) 
 | **Spectrum Efficiency** | 1× baseline | **3× – 5×** IMT-Advanced | 3× – 5× |
 | **Mobility** | 350 km/h | **500 km/h** (high-speed rail) | ~1.4× |
 | **Air-Interface Latency** | 10 ms | **1 ms** | 10× lower |
-| **Connection Density** | $10^5$ devices/$\text{km}^2$ | **$10^6$ devices/$\text{km}^2$** | 10× |
+| **Connection Density** | 10⁵ devices/km² | **10⁶ devices/km²** | 10× |
 | **Network Energy Efficiency** | 1× baseline | **100×** IMT-Advanced | 100× |
-| **Area Traffic Capacity** | 0.1 Mbps/$\text{m}^2$ | **10 Mbps/$\text{m}^2$** | 100× |
+| **Area Traffic Capacity** | 0.1 Mbps/m² | **10 Mbps/m²** | 100× |
 
 ---
 
@@ -161,7 +161,7 @@ Global 5G standards ensure multi-vendor interoperability, global roaming, and ec
 | **IMT-2020** | International Mobile Telecommunications-2020 | ITU-R official requirements and framework for 5G systems. |
 | **eMBB** | Enhanced Mobile Broadband | 5G usage scenario focused on high throughput, capacity, and seamless broadband experience. |
 | **uRLLC** | Ultra-Reliable and Low-Latency Communications | 5G usage scenario targeting 1 ms air-interface latency and 99.999% reliability for mission-critical control. |
-| **mMTC** | Massive Machine-Type Communications | 5G usage scenario supporting up to $10^6$ low-power IoT connections per $\text{km}^2$. |
+| **mMTC** | Massive Machine-Type Communications | 5G usage scenario supporting up to 10⁶ low-power IoT connections per km². |
 | **3GPP** | 3rd Generation Partnership Project | Global standards alliance producing 3G/4G/5G/5G-Advanced technical specifications. |
 | **FR1 / FR2** | Frequency Range 1 / Frequency Range 2 | 5G NR spectrum designations: FR1 is Sub-6 GHz (410 MHz–7.125 GHz); FR2 is mmWave (24.25–52.6 GHz). |
 | **5GtoC / 5GtoB** | 5G to Consumer / 5G to Business | Distinction between consumer mobile broadband services and enterprise/vertical industry digital solutions. |
@@ -174,7 +174,7 @@ Global 5G standards ensure multi-vendor interoperability, global roaming, and ec
 1. **Q:** Which three core application scenarios are defined by ITU-R IMT-2020 for 5G?
    - **A:** **eMBB** (*Enhanced Mobile Broadband*), **uRLLC** (*Ultra-Reliable and Low-Latency Communications*), and **mMTC** (*Massive Machine-Type Communications*).
 2. **Q:** What are the IMT-2020 target values for 5G peak downlink data rate, air-interface latency, and connection density?
-   - **A:** **20 Gbps** peak downlink rate, **1 ms** air-interface latency, and **$10^6$ connections/$\text{km}^2$** connection density.
+   - **A:** **20 Gbps** peak downlink rate, **1 ms** air-interface latency, and **10⁶ connections/km²** connection density.
 3. **Q:** Which 3GPP Release froze the first full 5G commercial standard (supporting NSA and SA primarily for eMBB), and which Release introduced RedCap and NTN?
    - **A:** **3GPP Release 15** froze the first 5G standard (eMBB, NSA/SA); **3GPP Release 17** introduced **RedCap** (*Reduced Capability*) and **NTN** (*Non-Terrestrial Networks*).
 4. **Q:** Why is Mid-Band C-Band (3.3–4.2 GHz in FR1) considered the primary commercial deployment band for 5G?
@@ -319,7 +319,7 @@ In 4G LTE, a base station typically consisted of **BBU** (Baseband Unit) + **RRU
 To achieve 20 Gbps peak throughput, 1 ms air-interface latency, and massive capacity, 5G New Radio (**NR**) introduces six foundational physical-layer innovations:
 
 1. **Flexible Numerology (Subcarrier Spacing — SCS) & New Waveform (F-OFDM):**
-   - Unlike 4G LTE's fixed 15 kHz subcarrier spacing, 5G NR supports scalable numerologies: $\Delta f = 15 \times 2^{\mu}\text{ kHz}$ where $\mu \in \{0,1,2,3,4\}$ (**15, 30, 60, 120, 240 kHz**).
+   - Unlike 4G LTE's fixed 15 kHz subcarrier spacing, 5G NR supports scalable numerologies: `Δf = 15 × 2^μ kHz` where `μ ∈ {0, 1, 2, 3, 4}` (**15, 30, 60, 120, 240 kHz**).
    - Wider SCS (e.g., 30/60/120 kHz) shortens OFDM symbol duration and Transmission Time Interval (TTI), directly slashing air-interface latency and increasing tolerance to phase noise in mmWave bands.
    - **Filtered-OFDM (F-OFDM)** / sub-band filtering allows different numerologies and services (eMBB, uRLLC, mMTC) to coexist efficiently within the same carrier with minimal guard bands.
 2. **Massive MIMO & 3D Beamforming:**
@@ -556,7 +556,7 @@ To serve diverse enterprise workloads, 5G networks expose six fundamental atomic
 2. **Ultra-Low Latency & Deterministic Jitter (uRLLC):**
    - Achieves air-interface latency down to 1 ms and end-to-end campus latency of **<10–20 ms** via mini-slot scheduling, wider subcarrier spacing (30/60 kHz), **MEC Edge UPF**, and **FlexE** transport hard pipes.
 3. **Massive Connectivity (mMTC & RedCap):**
-   - Supports dense industrial deployments up to $10^6\text{ devices/km}^2$ combining NB-IoT, RedCap, and 5G NR terminals under unified SIM/eSIM lifecycle management.
+   - Supports dense industrial deployments up to **10⁶ devices/km²** combining NB-IoT, RedCap, and 5G NR terminals under unified SIM/eSIM lifecycle management.
 4. **High Reliability & Isolation (Network Slicing + Redundancy):**
    - Delivers **99.99% – 99.999%** transmission reliability via packet duplication (PDCP duplication), dual-connectivity, multi-link redundancy, and E2E Network Slicing (**RAN + FlexE/SRv6 + Dedicated UPF**).
 5. **Local Offloading & Edge Computing (MEC):**

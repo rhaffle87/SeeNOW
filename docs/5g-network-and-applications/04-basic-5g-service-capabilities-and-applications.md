@@ -38,7 +38,7 @@ To serve diverse enterprise workloads, 5G networks expose six fundamental atomic
 2. **Ultra-Low Latency & Deterministic Jitter (uRLLC):**
    - Achieves air-interface latency down to 1 ms and end-to-end campus latency of **<10–20 ms** via mini-slot scheduling, wider subcarrier spacing (30/60 kHz), **MEC Edge UPF**, and **FlexE** transport hard pipes.
 3. **Massive Connectivity (mMTC & RedCap):**
-   - Supports dense industrial deployments up to $10^6\text{ devices/km}^2$ combining NB-IoT, RedCap, and 5G NR terminals under unified SIM/eSIM lifecycle management.
+   - Supports dense industrial deployments up to **10⁶ devices/km²** combining NB-IoT, RedCap, and 5G NR terminals under unified SIM/eSIM lifecycle management.
 4. **High Reliability & Isolation (Network Slicing + Redundancy):**
    - Delivers **99.99% – 99.999%** transmission reliability via packet duplication (PDCP duplication), dual-connectivity, multi-link redundancy, and E2E Network Slicing (**RAN + FlexE/SRv6 + Dedicated UPF**).
 5. **Local Offloading & Edge Computing (MEC):**

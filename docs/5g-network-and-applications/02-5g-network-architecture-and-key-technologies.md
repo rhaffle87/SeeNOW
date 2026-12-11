@@ -135,7 +135,7 @@ In 4G LTE, a base station typically consisted of **BBU** (Baseband Unit) + **RRU
 To achieve 20 Gbps peak throughput, 1 ms air-interface latency, and massive capacity, 5G New Radio (**NR**) introduces six foundational physical-layer innovations:
 
 1. **Flexible Numerology (Subcarrier Spacing — SCS) & New Waveform (F-OFDM):**
-   - Unlike 4G LTE's fixed 15 kHz subcarrier spacing, 5G NR supports scalable numerologies: $\Delta f = 15 \times 2^{\mu}\text{ kHz}$ where $\mu \in \{0,1,2,3,4\}$ (**15, 30, 60, 120, 240 kHz**).
+   - Unlike 4G LTE's fixed 15 kHz subcarrier spacing, 5G NR supports scalable numerologies: `Δf = 15 × 2^μ kHz` where `μ ∈ {0, 1, 2, 3, 4}` (**15, 30, 60, 120, 240 kHz**).
    - Wider SCS (e.g., 30/60/120 kHz) shortens OFDM symbol duration and Transmission Time Interval (TTI), directly slashing air-interface latency and increasing tolerance to phase noise in mmWave bands.
    - **Filtered-OFDM (F-OFDM)** / sub-band filtering allows different numerologies and services (eMBB, uRLLC, mMTC) to coexist efficiently within the same carrier with minimal guard bands.
 2. **Massive MIMO & 3D Beamforming:**
